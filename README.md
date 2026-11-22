@@ -9,18 +9,18 @@
 <div align="center">
 <details>
   <summary>
-    <img width="166" alt="Untitled474_20260804185756" src="https://github.com/user-attachments/assets/26df57c6-75e4-4fbe-b3eb-b2772d8f24a7" />
-    <img width="166" alt="Untitled474_20260804183127" src="https://github.com/user-attachments/assets/e57403ef-9ad3-47fe-bd55-bbae1998ab7d" />
+    <img width="110" alt="Untitled474_20260804185756" src="https://github.com/user-attachments/assets/26df57c6-75e4-4fbe-b3eb-b2772d8f24a7" />
+    <img width="110" alt="Untitled474_20260804183127" src="https://github.com/user-attachments/assets/e57403ef-9ad3-47fe-bd55-bbae1998ab7d" />
 </summary>
   <br>
-  Fandoms; formula 1, animal jam, umamusume, percy jackson and the olympians, my singing monsters, severance and a lot more!
+  Fandoms; formula 1, animal jam, umamusume, percy jackson and the olympians, my singing monsters, severance, alien stage and a lot more!
 </details>
 </div>
 
 <p align="center"> hi there! </p>
 <p align="center"> i normally wait to be noticed by ppl so dont think that i wont answer any whispers ;DD </p>
 
-<p align="center"> **<code style="color : #292739"> if you like f1 please interact with me! C+H is ok I really like cuddling ;) and whisper to interact!!  </code>** </p>
+<p align="center"> **<code style="color : #ff7431"> if you like f1 please interact with me! C+H is ok I really like cuddling ;) and whisper to interact!!  </code>** </p>
 
 <p align="center"> 
   <a href="https://oscarpiastri.com" target="_blank">
