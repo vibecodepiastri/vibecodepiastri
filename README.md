@@ -13,7 +13,7 @@
     <img width="110" alt="Untitled474_20260804183127" src="https://github.com/user-attachments/assets/e57403ef-9ad3-47fe-bd55-bbae1998ab7d" />
 </summary>
   <br>
-  Fandoms; formula 1, animal jam, umamusume, percy jackson and the olympians, my singing monsters, severance, alien stage and a lot more!
+  Fandoms; formula 1, animal jam, umamusume, halley labs, my singing monsters, severance, alien stage and a lot more!
 </details>
 </div>
 
